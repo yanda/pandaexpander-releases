@@ -3,6 +3,14 @@
     <channel>
         <title>PandaExpander</title>
         <item>
+            <title>2.0.0</title>
+            <pubDate>Sat, 28 Nov 2026 16:13:26 -0800</pubDate>
+            <sparkle:version>202611282306</sparkle:version>
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/yanda/pandaexpander-releases/releases/download/v2.0.0/PandaExpander-2.0.0-202611282306.dmg" length="7310471" type="application/octet-stream" sparkle:edSignature="HrUSQLv3UCDX+CeeecLdPFzN0VOhmd+XTzz3k+9M0JKA1yKXGyTQNZDptyUqzhiv0ky0ZrX66cNla4a8PLtBDw=="/>
+        </item>
+        <item>
             <title>1.5.0</title>
             <pubDate>Tue, 17 Nov 2026 11:01:37 -0800</pubDate>
             <sparkle:version>202611171849</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/yanda/pandaexpander-releases/releases/download/v1.4.1/PandaExpander-1.4.1-202611161840.dmg" length="7047440" type="application/octet-stream" sparkle:edSignature="i0aHZOu08wf+VR+zyjoztOItIoTkD9J62PsjiCWOBIyFVY2wELw/DIujUzlIURhORHrtGZbpfxlkjpcKhQXtDw=="/>
-        </item>
-        <item>
-            <title>1.4.0</title>
-            <pubDate>Tue, 03 Nov 2026 11:38:36 -0500</pubDate>
-            <sparkle:version>202611031634</sparkle:version>
-            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/yanda/pandaexpander-releases/releases/download/v1.4.0/PandaExpander-1.4.0-202611031634.dmg" length="7064791" type="application/octet-stream" sparkle:edSignature="ncnWgEiboph/txLBTdkhf/b1Ecm1g1nFmjm4swf0vo3nXwkudI0e4QaErZ/91qiFpAd92OEwK1xgJKW4Sl7CDA=="/>
         </item>
     </channel>
 </rss>
